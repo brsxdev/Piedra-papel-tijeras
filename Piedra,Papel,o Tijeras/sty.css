@@ -1,0 +1,50 @@
+
+
+
+#central{
+    margin-left: 40rem;
+    margin-top: 15rem;
+    height: 10vh;
+    width: 60%;
+}
+
+#texto1{
+    font-size:5rem;
+    font-weight: bold;
+    color: red;
+    opacity: 0;
+    transition: opacity 1s;
+}
+
+#botones{
+    margin-left: 25rem;
+    margin-top: -8rem;
+    opacity: 0;
+    transition: opacity 1s;
+}
+#tijeras{
+    position: relative;
+    padding: 0.8rem;
+    top: -0.2rem
+}
+button{
+    display: inline-block;
+    padding: 0.5rem;
+    margin-left: 1rem;
+}
+
+#Resultados{
+    margin-left: 35rem;
+    margin-top: -19rem;
+    transition: opacity 1s;
+    opacity: 0;
+}
+
+
+#us,#cp{
+    font-size: 5rem;
+    transition: opacity 1s;
+    opacity: 1;
+}
+
+
